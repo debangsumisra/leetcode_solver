@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #222222;
+    border-radius: 2px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #39FF14;
+  }
+}
+
+body {
+  background-color: #050505;
+  color: #d1d1d1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "The Socratic LeetCode Mastermind",
+  "description": "An expert, witty, and mischievous Socratic LeetCode tutor guiding engineers through the 8-Step Problem Solving Framework with interactive MCQs, ASCII tracing, meme hints, and live code dry-runs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
